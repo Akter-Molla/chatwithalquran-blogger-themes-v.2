@@ -1,0 +1,2703 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:version='2' class='v2' expr:dir='data:blog.languageDirection' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<head>
+  <meta content='IE=edge' http-equiv='X-UA-Compatible'/>
+  <meta content='width=device-width, initial-scale=1' name='viewport'/>
+  <meta content='ইসলামিক চ্যাটবট প্ল্যাটফর্ম - কুরআন, হাদিস ও তাফসীর সম্পর্কিত প্রশ্নের উত্তর পান' name='description'/>
+  <meta content='ইসলামিক চ্যাটবট, কুরআন তাফসীর, হাদিস অনুসন্ধান, ইসলামিক প্রশ্নোত্তর' name='keywords'/>
+  <meta content='আকতারুজ্জামান মোল্লা' name='author'/>
+  
+  <b:include data='blog' name='all-head-content'/>
+  <title><data:blog.pageTitle/> | ইসল&#2494;ম&#2495;ক চ&#2509;য&#2494;টবট প&#2509;ল&#2509;য&#2494;টফর&#2509;ম</title>
+  
+  <!-- Fonts -->
+  <link href='https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&amp;family=Poppins:wght@300;400;500;600;700&amp;display=swap' rel='stylesheet'/>
+  <link href='https://fonts.maateen.me/solaiman-lipi/font.css' rel='stylesheet'/>
+  <link href='https://fonts.googleapis.com/earlyaccess/amiri.css' rel='stylesheet'/>
+  <link href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css' rel='stylesheet'/>
+  <link href='https://fonts.googleapis.com/css2?family=Scheherazade+New:wght@400;700&amp;display=swap' rel='stylesheet'/>
+  <link href='https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600&amp;display=swap' rel='stylesheet'/>
+  
+  <!-- Favicon -->
+  <link href='https://images.app.goo.gl/CjJtAevhEd5u4W337' rel='icon' type='image/png'/>
+  
+  <!-- Open Graph Meta Tags -->
+  <meta content='ইসলামিক চ্যাটবট প্ল্যাটফর্ম' property='og:title'/>
+  <meta content='কুরআন, হাদিস ও তাফসীর সম্পর্কিত প্রশ্নের উত্তর পান আমাদের AI চ্যাটবটের মাধ্যমে' property='og:description'/>
+  <meta content='website' property='og:type'/>
+  <meta content='https://yourwebsite.com' property='og:url'/>
+  <meta content='https://images.app.goo.gl/CjJtAevhEd5u4W337' property='og:image'/>
+  
+  <b:skin><![CDATA[/* ================= ROOT VARIABLES ================= */
+:root {
+  --primary-color: #1a5f7a;
+  --primary-dark: #114257;
+  --secondary-color: #57c5b6;
+  --accent-color: #159895;
+  --light-color: #f9f9f9;
+  --dark-color: #333;
+  --text-color: #444;
+  --light-text: #777;
+  --border-radius: 8px;
+  --box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  --transition: all 0.3s ease;
+  --success-color: #28a745;
+  --warning-color: #ffc107;
+  --error-color: #dc3545;
+  --arabic-font-family: 'Amiri', serif;
+  --arabic-font-size: 1.8rem;
+  --bengali-font-size: 1.1rem;
+  
+  /* Chatbot specific variables */
+  --chatbot-primary: #2e7d32;
+  --chatbot-secondary: #1b5e20;
+  --chatbot-accent: #4caf50;
+  --chatbot-light-text: #757575;
+  --chatbot-arabic-font: 'Scheherazade New', 'Traditional Arabic', 'Amiri', serif;
+  --chatbot-bengali-font: 'Hind Siliguri', 'Kalpurush', 'SolaimanLipi', sans-serif;
+  --chat-bg: #fafafa;
+  --sidebar-bg: #f5f5f5;
+  --settings-bg: #fff;
+}
+
+/* Dark Mode Variables */
+[data-theme="dark"] {
+  --primary-color: #4caf50;
+  --secondary-color: #81c784;
+  --accent-color: #2e7d32;
+  --light-text: #bdbdbd;
+  --chat-bg: #2d2d2d;
+  --text-color: #f5f5f5;
+  --sidebar-bg: #3d3d3d;
+  --settings-bg: #424242;
+}
+
+/* ================= BASE STYLES ================= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+body { 
+  font-family: 'Poppins', 'Noto Sans Bengali', 'SolaimanLipi', sans-serif; 
+  background: var(--light-color); 
+  margin: 0; 
+  color: var(--text-color); 
+  line-height: 1.6; 
+  overflow-x: hidden; 
+}
+
+/* ================= HEADER ================= */
+.header-flex-container {
+  background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.header-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 15px 20px;
+}
+
+/* Logo & Site Title */
+.header-left a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: white;
+}
+
+.header-left img.logo {
+  width: 50px;
+  height: 50px;
+  margin-right: 15px;
+  border-radius: var(--border-radius);
+}
+
+.header-left .site-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+/* Menu Links */
+.header-right {
+  display: flex;
+  gap: 25px;
+}
+
+.header-right a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  position: relative;
+  transition: var(--transition);
+}
+
+.header-right a:hover {
+  color: var(--secondary-color);
+}
+
+.header-right a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background: var(--secondary-color);
+  bottom: -3px;
+  left: 0;
+  transition: var(--transition);
+}
+
+.header-right a:hover::after {
+  width: 100%;
+}
+
+/* Remove duplicate header styles */
+.header {
+  display: none;
+}
+
+/* ================= CONTAINER & SECTIONS ================= */
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Section Titles */
+.section-title {
+  text-align: center;
+  margin-bottom: 50px;
+  animation: fadeIn 0.8s ease;
+}
+
+.section-title h2 {
+  color: var(--primary-color);
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+  position: relative;
+  display: inline-block;
+}
+
+.section-title h2::after {
+  content: '';
+  position: absolute;
+  width: 50px;
+  height: 3px;
+  background: var(--accent-color);
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.section-title p {
+  color: var(--text-color);
+  max-width: 700px;
+  margin: 0 auto;
+  font-size: 1.1rem;
+}
+
+/* Side-by-side sections */
+.side-by-side-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: space-between;
+  margin: 40px 0;
+  animation: fadeInUp 0.8s ease;
+}
+
+.side-by-side-section {
+  flex: 1;
+  min-width: 300px;
+  background: white;
+  padding: 30px;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  transition: var(--transition);
+}
+
+.side-by-side-section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Intro Section */
+.intro-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 60px;
+  border-radius: var(--border-radius);
+  margin: 60px auto;
+  box-shadow: var(--box-shadow);
+  max-width: 1200px;
+  animation: fadeIn 0.8s ease;
+}
+
+.intro-text {
+  flex: 1;
+  padding-right: 40px;
+}
+
+.intro-text h1 {
+  color: var(--primary-color);
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  line-height: 1.3;
+}
+
+.intro-text p {
+  font-size: 1.1rem;
+  color: var(--text-color);
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: var(--accent-color);
+  color: white;
+  padding: 12px 30px;
+  border: none;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: var(--transition);
+  box-shadow: 0 4px 10px rgba(21, 152, 149, 0.3);
+}
+
+.btn:hover {
+  background-color: var(--primary-dark);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(21, 152, 149, 0.4);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid var(--accent-color);
+  color: var(--accent-color);
+}
+
+.btn-outline:hover {
+  background: var(--accent-color);
+  color: white;
+}
+
+.intro-image {
+  flex: 1;
+  text-align: center;
+  position: relative;
+}
+
+.intro-image img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  animation: float 6s ease-in-out infinite;
+}
+
+/* Service Section */
+.service-section {
+  padding: 80px 0;
+  background: #f5f9ff;
+}
+
+.service-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.service-card {
+  background: white;
+  border-radius: var(--border-radius);
+  width: 320px;
+  padding: 40px 30px;
+  text-align: center;
+  box-shadow: var(--box-shadow);
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+
+.service-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: var(--accent-color);
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+}
+
+.service-card h3 {
+  color: var(--primary-color);
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+.service-card .icon {
+  font-size: 3rem;
+  color: var(--accent-color);
+  margin-bottom: 20px;
+  display: inline-block;
+  transition: var(--transition);
+}
+
+.service-card:hover .icon {
+  transform: scale(1.1);
+}
+
+.service-card p {
+  font-size: 1rem;
+  margin-bottom: 20px;
+  color: var(--light-text);
+}
+
+.service-card ul {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+}
+
+.service-card li {
+  font-size: 0.95rem;
+  margin-bottom: 12px;
+  position: relative;
+  padding-left: 25px;
+}
+
+.service-card li::before {
+  content: '✓';
+  color: var(--accent-color);
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+}
+
+/* Pricing Section */
+.pricing-section {
+  padding: 80px 0;
+  background: white;
+}
+
+.pricing-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.pricing-card {
+  background: white;
+  padding: 40px 30px;
+  width: 320px;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  transition: var(--transition);
+  border: 1px solid #eee;
+  position: relative;
+}
+
+.pricing-card:hover {
+  transform: translateY(-10px);
+  border-color: var(--accent-color);
+}
+
+.pricing-card.popular {
+  border: 2px solid var(--accent-color);
+  position: relative;
+}
+
+.pricing-card.popular::before {
+  content: 'Most Popular';
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--accent-color);
+  color: white;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.pricing-card h3 {
+  color: var(--primary-color);
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+.pricing-card p {
+  color: var(--text-color);
+  font-size: 1rem;
+  margin-bottom: 25px;
+  min-height: 60px;
+}
+
+.pricing-card .price {
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: var(--accent-color);
+  margin-bottom: 25px;
+}
+
+.pricing-card .price span {
+  font-size: 1rem;
+  font-weight: normal;
+  color: var(--text-color);
+}
+
+.pricing-card ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 30px;
+  text-align: left;
+}
+
+.pricing-card li {
+  font-size: 0.95rem;
+  margin-bottom: 12px;
+  position: relative;
+  padding-left: 25px;
+}
+
+.pricing-card li::before {
+  content: '•';
+  color: var(--accent-color);
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+}
+
+/* Contact Section */
+.contact-section {
+  padding: 80px 0;
+  background: #f5f9ff;
+}
+
+.contact-container {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.contact-info {
+  flex: 1;
+  min-width: 300px;
+  background: white;
+  padding: 40px;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+}
+
+.contact-info h3 {
+  color: var(--primary-color);
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}
+
+.contact-details {
+  margin-top: 30px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.contact-icon {
+  font-size: 1.5rem;
+  color: var(--accent-color);
+  margin-right: 15px;
+  min-width: 30px;
+  text-align: center;
+}
+
+.contact-text h4 {
+  margin: 0 0 5px 0;
+  color: var(--primary-color);
+}
+
+.contact-text p {
+  margin: 0;
+  color: var(--text-color);
+}
+
+.social-links {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: var(--primary-color);
+  color: white;
+  border-radius: 50%;
+  transition: var(--transition);
+  text-decoration: none;
+}
+
+.social-link:hover {
+  background: var(--accent-color);
+  transform: translateY(-3px);
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  padding: 40px;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  flex: 1;
+  min-width: 300px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-weight: 500;
+  color: var(--primary-color);
+}
+
+.contact-form input, .contact-form textarea, .contact-form select {
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: var(--border-radius);
+  font-size: 1rem;
+  transition: var(--transition);
+  font-family: inherit;
+}
+
+.contact-form input:focus, .contact-form textarea:focus, .contact-form select:focus {
+  outline: none;
+  border-color: var(--accent-color);
+  box-shadow: 0 0 0 3px rgba(21, 152, 149, 0.2);
+}
+
+.contact-form textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+/* Prayer Times Section */
+.prayer-times {
+  background: white;
+  padding: 30px;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.prayer-times h3 {
+  color: var(--primary-color);
+  margin-bottom: 20px;
+}
+
+.prayer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.prayer-card {
+  background: #f5f9ff;
+  padding: 15px;
+  border-radius: var(--border-radius);
+  transition: var(--transition);
+}
+
+.prayer-card.active {
+  background: var(--primary-color);
+  color: white;
+}
+
+.prayer-card.active .prayer-name {
+  color: white;
+}
+
+.prayer-name {
+  font-weight: 600;
+  color: var(--primary-color);
+  margin-bottom: 5px;
+}
+
+.prayer-time {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.location-selector {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.location-btn {
+  padding: 8px 15px;
+  background: #f5f5f5;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.location-btn.active {
+  background: var(--accent-color);
+  color: white;
+}
+
+/* Daily Ayat Section */
+.daily-ayat {
+  background: white;
+  padding: 30px;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.daily-ayat h3 {
+  color: var(--primary-color);
+  margin-bottom: 20px;
+}
+
+.ayat-text {
+  font-family: var(--arabic-font-family);
+  font-size: var(--arabic-font-size);
+  line-height: 1.8;
+  margin-bottom: 20px;
+  direction: rtl;
+}
+
+.ayat-translation {
+  font-size: var(--bengali-font-size);
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.ayat-reference {
+  font-style: italic;
+  color: var(--light-text);
+  margin-bottom: 20px;
+}
+
+/* ================= CHATBOT STYLES ================= */
+.chatbot-section {
+  padding: 40px 0;
+  position: relative;
+}
+
+.chat-container {
+  max-width: 800px;
+  margin: 0 auto;
+  background: white;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  overflow: hidden;
+  position: relative;
+}
+
+.chat-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  background: var(--chatbot-primary);
+  color: white;
+}
+
+.chat-controls {
+  display: flex;
+  gap: 10px;
+}
+
+/* Chat Interface */
+#chatbot-interface {
+  height: 300px;
+  overflow-y: auto;
+  padding: 20px;
+  background: var(--chat-bg);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.message {
+  padding: 12px 16px;
+  border-radius: 18px;
+  max-width: 80%;
+  position: relative;
+  animation: fadeIn 0.3s ease;
+}
+
+.message.bot {
+  background: #e8f5e9;
+  align-self: flex-start;
+  border-bottom-left-radius: 4px;
+}
+
+.message.user {
+  background: #bbdefb;
+  align-self: flex-end;
+  border-bottom-right-radius: 4px;
+}
+
+.message.error {
+  background: #ffebee;
+  border: 1px solid #ffcdd2;
+}
+
+.message.success {
+  background: #e8f5e9;
+  border: 1px solid #c8e6c9;
+}
+
+.message.warning {
+  background: #fff8e1;
+  border: 1px solid #ffecb3;
+}
+
+.message.info {
+  background: #e3f2fd;
+  border: 1px solid #bbdefb;
+}
+
+.message-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.avatar {
+  width: 30px;
+  height: 30px;
+  background: var(--chatbot-accent);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 10px;
+  font-weight: bold;
+}
+
+.message-content {
+  line-height: 1.5;
+}
+
+.timestamp {
+  font-size: 0.75rem;
+  color: var(--light-text);
+  margin-top: 5px;
+  text-align: right;
+}
+
+.typing-indicator {
+  display: flex;
+  padding: 10px;
+  margin: 5px 0;
+}
+
+.typing-dot {
+  width: 8px;
+  height: 8px;
+  background-color: #9e9e9e;
+  border-radius: 50%;
+  margin: 0 3px;
+  animation: typing-animation 1.4s infinite ease-in-out;
+}
+
+.typing-dot:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.typing-dot:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.typing-dot:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+.arabic-ayat {
+  font-family: var(--chatbot-arabic-font);
+  font-size: var(--arabic-font-size);
+  text-align: right;
+  margin: 10px 0;
+  line-height: 2;
+  padding: 10px;
+  background: rgba(0, 0, 0, 0.03);
+  border-radius: 4px;
+}
+
+.bengali-text {
+  font-family: var(--chatbot-bengali-font);
+  font-size: var(--bengali-font-size);
+}
+
+.copy-btn {
+  background: var(--secondary-color);
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  margin-left: 5px;
+}
+
+.feedback-section {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed #ddd;
+}
+
+.feedback-btn {
+  background: transparent;
+  color: var(--light-text);
+  border: 1px solid #ddd;
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+.rating-container {
+  display: inline-block;
+  margin-left: 10px;
+}
+
+.rating-star {
+  cursor: pointer;
+  color: #ddd;
+  font-size: 1.2rem;
+}
+
+.rating-star.active,
+.rating-star:hover {
+  color: #ffc107;
+}
+
+.feedback-form {
+  display: none;
+  margin-top: 10px;
+  padding: 10px;
+  background: #f9f9f9;
+  border-radius: 4px;
+  border: 1px solid #eee;
+}
+
+.form-group {
+  margin-bottom: 10px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.form-group textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  resize: vertical;
+  min-height: 80px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.quick-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 15px 0;
+}
+
+.quick-action-btn {
+  background: #e0e0e0;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.3s;
+}
+
+.quick-action-btn:hover {
+  background: #d0d0d0;
+}
+
+.surah-selector {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 8px;
+  margin: 10px 0;
+  max-height: 200px;
+  overflow-y: auto;
+  padding: 10px;
+  background: #f9f9f9;
+  border-radius: 4px;
+  border: 1px solid #eee;
+}
+
+.surah-btn {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  text-align: center;
+  font-size: 0.9rem;
+  transition: all 0.3s;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.surah-btn:hover {
+  background: #f0f0f0;
+}
+
+.surah-btn.active {
+  background: var(--primary-color);
+  color: white;
+  border-color: var(--primary-color);
+}
+
+#load-more-btn {
+  grid-column: 1 / -1;
+  background: transparent;
+  border: 1px dashed #ddd;
+  padding: 8px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Input Area */
+.chat-input-container {
+  display: flex;
+  gap: 10px;
+  padding: 20px;
+  background: white;
+  border-top: 1px solid #eee;
+}
+
+#chatbot-input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: var(--border-radius);
+  font-family: var(--chatbot-bengali-font);
+  font-size: 1rem;
+}
+
+.chat-footer {
+  padding: 15px 20px;
+  text-align: center;
+  background: #f9f9f9;
+  border-top: 1px solid #eee;
+}
+
+/* Settings Panel */
+.settings-panel {
+  position: absolute;
+  top: 0;
+  right: -300px;
+  width: 300px;
+  height: 100%;
+  background: var(--settings-bg);
+  box-shadow: -4px 0 12px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  overflow-y: auto;
+  transition: right 0.3s ease;
+  z-index: 100;
+}
+
+.settings-panel.open {
+  right: 0;
+}
+
+.settings-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.settings-group {
+  margin-bottom: 20px;
+}
+
+.settings-group h3 {
+  margin-bottom: 12px;
+  color: var(--primary-color);
+}
+
+.font-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.font-select {
+  padding: 8px;
+  border-radius: var(--border-radius);
+  border: 1px solid #ddd;
+  width: 120px;
+}
+
+.size-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.size-btn {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f0f0f0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.size-value {
+  min-width: 30px;
+  text-align: center;
+}
+
+/* Fullscreen Mode */
+.fullscreen-mode {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: white;
+  z-index: 1000;
+  display: none;
+  flex-direction: column;
+}
+
+.fullscreen-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  background: var(--primary-color);
+  color: white;
+}
+
+.fullscreen-chat {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+  background: var(--chat-bg);
+}
+
+.fullscreen-input-container {
+  display: flex;
+  gap: 10px;
+  padding: 20px;
+  background: white;
+  border-top: 1px solid #eee;
+}
+
+/* Fullscreen Tafsir */
+.fullscreen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: white;
+  z-index: 1000;
+  overflow-y: auto;
+  padding: 20px;
+}
+
+.fullscreen-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.tafsir-container {
+  line-height: 1.8;
+  font-size: 1.1rem;
+}
+
+/* ================= FOOTER ================= */
+footer {
+  background: var(--primary-color);
+  color: white;
+  padding: 60px 0 30px;
+  margin-top: 50px;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+  padding: 0 20px;
+}
+
+.footer-column h3 {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.footer-column h3::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 50px;
+  height: 2px;
+  background: var(--accent-color);
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.footer-links a:hover {
+  color: white;
+  padding-left: 5px;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 30px;
+  margin-top: 30px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.copyright {
+  opacity: 0.8;
+  font-size: 0.9rem;
+}
+
+/* Back to Top Button */
+.back-to-top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 50px;
+  height: 50px;
+  background: var(--accent-color);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  transition: var(--transition);
+  opacity: 0;
+  visibility: hidden;
+  z-index: 999;
+}
+
+.back-to-top.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.back-to-top:hover {
+  background: var(--primary-dark);
+  transform: translateY(-3px);
+}
+
+/* ================= ANIMATIONS ================= */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0px); }
+}
+
+@keyframes typing-animation {
+  0%, 60%, 100% {
+    transform: translateY(0);
+  }
+  30% {
+    transform: translateY(-5px);
+  }
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1200px) {
+  .intro-section {
+    padding: 40px;
+  }
+}
+
+@media (max-width: 992px) {
+  .header-flex {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .header-right {
+    margin-top: 10px;
+    gap: 15px;
+  }
+  
+  .intro-section {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .intro-text {
+    padding-right: 0;
+    margin-bottom: 30px;
+  }
+  
+  .side-by-side-container {
+    flex-direction: column;
+  }
+  
+  .side-by-side-section {
+    min-width: 100%;
+  }
+  
+  .contact-container {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 768px) {
+  .header-left .site-title {
+    font-size: 1.5rem;
+  }
+
+  .header-right {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .header-right a {
+    margin: 5px 0;
+  }
+  
+  .section-title h2 {
+    font-size: 1.8rem;
+  }
+  
+  .service-card, .pricing-card {
+    width: 100%;
+    max-width: 400px;
+  }
+  
+  .contact-form {
+    padding: 30px;
+  }
+  
+  .prayer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .message {
+    max-width: 90%;
+  }
+  
+  .surah-selector {
+    grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+  }
+  
+  .settings-panel {
+    width: 250px;
+    right: -250px;
+  }
+}
+
+@media (max-width: 576px) {
+  .intro-section {
+    padding: 30px 20px;
+  }
+  
+  .intro-text h1 {
+    font-size: 1.8rem;
+  }
+  
+  .btn {
+    padding: 10px 25px;
+  }
+  
+  .footer-content {
+    grid-template-columns: 1fr;
+  }
+  
+  .prayer-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .section-title h2 {
+    font-size: 2rem;
+  }
+  
+  .section-title p {
+    font-size: 1rem;
+  }
+}
+  ]]></b:skin>
+</head>
+
+<body>
+  <!-- Header Widget -->
+  <b:section class='header-section' id='header-section' showaddelement='yes'>
+    <b:widget id='HTML1' locked='true' title='' type='HTML'>
+      <b:widget-settings>
+        <b:widget-setting name='content'><![CDATA[<div class='header-flex-container'>
+            <div class='header-flex'>
+              <div class='header-left'>
+                <a href='/'>
+                  <img class='logo' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimOBoVAGa9g8OkhKjnIJu6POtl6tGyKWUyhD4V2HWg-9yb0V2knOpGpz9gjj1dXS7wVsKkg5IYtt-up4tdShg3qLg6UbKy4C8wYmjARXM9voODWgJq7YvvitF_rhk98iqlBwUO4X5hmDgCGHkoEkvrkni2js7DlULhOtX5OxfOXCwVx2M/s1600/al%20quran%20bot%20logo.png' alt='Logo'/>
+                  <div class='site-title'>Chat With Al Quran</div>
+                </a>
+              </div>
+              <div class='header-right'>
+                <a href='#intro'>হোম</a>
+                <a href='#services'>সেবাসমূহ</a>
+                <a href='#pricing'>মূল্য তালিকা</a>
+                <a href='#resources'>রিসোর্স</a>
+                <a href='#chatbot'>চ্যাটবট</a>
+                <a href='#contact'>যোগাযোগ</a>
+              </div>
+            </div>
+          </div>]]></b:widget-setting>
+      </b:widget-settings>
+      <b:includable id='main'>
+  <!-- only display title if it's non-empty -->
+  <b:if cond='data:title != &quot;&quot;'>
+    <h2 class='title'><data:title/></h2>
+  </b:if>
+  <div class='widget-content'>
+    <data:content/>
+  </div>
+
+  <b:include name='quickedit'/>
+</b:includable>
+    </b:widget>
+  </b:section>
+
+  <!-- Main Content Container -->
+  <div class='container'>
+    <!-- Intro Section Widget -->
+    <b:section class='intro-section-widget' id='intro-section-widget' showaddelement='yes'>
+      <b:widget id='HTML2' locked='false' title='' type='HTML'>
+        <b:widget-settings>
+          <b:widget-setting name='content'><![CDATA[<section class='intro-section' id='intro'>
+              <div class='intro-text'>
+                <h1>🌙 সুবহমত আমাদের ইসলামিক চ্যাটবট প্ল্যাটফর্ম</h1>
+                <p>আমাদের উন্নত AI চ্যাটবটের মাধ্যমে আপনি ইসলামিক বিষয়ে যেকোন প্রশ্নের উত্তর পান। কুরআন, হাদিস, তাফসীর ও ফিকহ সম্পর্কিত প্রশ্নের নির্ভুল উত্তর পান এখনই চ্যাট শুরু করুন।</p>
+                <div style='display: flex; gap: 15px; flex-wrap: wrap;'>
+                  <a class='btn' href='#chatbot'>চ্যাট শুরু করুন</a>
+                  <a class='btn btn-outline' href='#services'>আমাদের সেবা</a>
+                </div>
+              </div>
+              <div class='intro-image'>
+                <img alt='Islamic Chatbot' src='https://shorturl.at/itbYl'/>
+              </div>
+            </section>]]></b:widget-setting>
+        </b:widget-settings>
+        <b:includable id='main'>
+  <!-- only display title if it's non-empty -->
+  <b:if cond='data:title != &quot;&quot;'>
+    <h2 class='title'><data:title/></h2>
+  </b:if>
+  <div class='widget-content'>
+    <data:content/>
+  </div>
+
+  <b:include name='quickedit'/>
+</b:includable>
+      </b:widget>
+    </b:section>
+
+    <!-- Daily Ayat Widget -->
+    <b:section class='daily-ayat-widget' id='daily-ayat-widget' showaddelement='yes'>
+      <b:widget id='HTML3' locked='false' title='' type='HTML'>
+        <b:widget-settings>
+          <b:widget-setting name='content'><![CDATA[<section class='daily-ayat'>
+              <h3>📖 আজকের আয়াত</h3>
+              <div class='ayat-text' id='daily-ayat-arabic'>اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ</div>
+              <div class='ayat-translation' id='daily-ayat-translation'>আল্লাহ, তিনি ছাড়া কোন ইলাহ নেই, তিনি চিরঞ্জীব, সবকিছুর ধারক</div>
+              <div class='ayat-reference' id='daily-ayat-reference'>সূরা আল-বাকারা, আয়াত ২৫৫ (আয়াতুল কুরসী)</div>
+              <button class='btn' onclick='loadRandomAyat()'>অন্য আয়াত দেখুন</button>
+            </section>]]></b:widget-setting>
+        </b:widget-settings>
+        <b:includable id='main'>
+  <!-- only display title if it's non-empty -->
+  <b:if cond='data:title != &quot;&quot;'>
+    <h2 class='title'><data:title/></h2>
+  </b:if>
+  <div class='widget-content'>
+    <data:content/>
+  </div>
+
+  <b:include name='quickedit'/>
+</b:includable>
+      </b:widget>
+    </b:section>
+
+    <!-- Prayer Times Widget -->
+    <b:section class='prayer-times-widget' id='prayer-times-widget' showaddelement='yes'>
+      <b:widget id='HTML4' locked='false' title='' type='HTML'>
+        <b:widget-settings>
+          <b:widget-setting name='content'><![CDATA[<section class='prayer-times'>
+              <h3>🕌 আজকের নামাজের সময়</h3>
+              <div class='location-selector'>
+                <button class='location-btn active' onclick='updatePrayerTimes("dhaka")'>ঢাকা</button>
+                <button class='location-btn' onclick='updatePrayerTimes("chittagong")'>চট্টগ্রাম</button>
+                <button class='location-btn' onclick='updatePrayerTimes("khulna")'>খুলনা</button>
+                <button class='location-btn' onclick='updatePrayerTimes("rajshahi")'>রাজশাহী</button>
+              </div>
+              <div class='prayer-grid'>
+                <div class='prayer-card active' id='fajr-time'>
+                  <div class='prayer-name'>ফজর</div>
+                  <div class='prayer-time'>৪:৩০ AM</div>
+                </div>
+                <div class='prayer-card' id='dhuhr-time'>
+                  <div class='prayer-name'>জোহর</div>
+                  <div class='prayer-time'>১২:১৫ PM</div>
+                </div>
+                <div class='prayer-card' id='asr-time'>
+                  <div class='prayer-name'>আসর</div>
+                  <div class='prayer-time'>৪:০০ PM</div>
+                </div>
+                <div class='prayer-card' id='maghrib-time'>
+                  <div class='prayer-name'>মাগরিব</div>
+                  <div class='prayer-time'>৬:৩০ PM</div>
+                </div>
+                <div class='prayer-card' id='isha-time'>
+                  <div class='prayer-name'>ইশা</div>
+                  <div class='prayer-time'>৮:۰۰ PM</div>
+                </div>
+              </div>
+            </section>]]></b:widget-setting>
+        </b:widget-settings>
+        <b:includable id='main'>
+  <!-- only display title if it's non-empty -->
+  <b:if cond='data:title != &quot;&quot;'>
+    <h2 class='title'><data:title/></h2>
+  </b:if>
+  <div class='widget-content'>
+    <data:content/>
+  </div>
+
+  <b:include name='quickedit'/>
+</b:includable>
+      </b:widget>
+    </b:section>
+
+    <!-- Services Section Widget -->
+    <b:section class='services-section-widget' id='services-section-widget' showaddelement='yes'>
+      <b:widget id='HTML5' locked='false' title='' type='HTML'>
+        <b:widget-settings>
+          <b:widget-setting name='content'><![CDATA[<section class='service-section' id='services'>
+              <div class='section-title'>
+                <h2>আমাদের সেবাসমূহ</h2>
+                <p>ইসলামিক জ্ঞানের বিভিন্ন ক্ষেত্রে বিশেষায়িত সেবা যা আপনার ধর্মীয় জ্ঞান বৃদ্ধিতে সহায়ক হবে</p>
+              </div>
+              
+              <div class='service-cards'>
+                <!-- Service 1 -->
+                <div class='service-card'>
+                  <div class='icon'>📖</div>
+                  <h3>কুরআন তাফসীর</h3>
+                  <p>কুরআনের আয়াতগুলোর গভীর তাফসীর ও ব্যাখ্যা জানতে বিশেষজ্ঞ মুফাসসিরদের রেফারেন্স সহ</p>
+                  <ul>
+                    <li>সহজ ও বোধগম্য ভাষায় তাফসীর</li>
+                    <li>বিভিন্ন মুফাসসিরের মতামত</li>
+                    <li>প্রাসঙ্গিক হাদিসের রেফারেন্স</li>
+                    <li>প্রশ্নোত্তর সিস্টেম</li>
+                  </ul>
+                </div>
+
+                <!-- Service 2 -->
+                <div class='service-card'>
+                  <div class='icon'>💬</div>
+                  <h3>ইসলামিক প্রশ্নোত্তর</h3>
+                  <p>আপনার যেকোন ইসলামিক প্রশ্নের উত্তর পান বিশেষজ্ঞ আলেমদের কাছ থেকে</p>
+                  <ul>
+                    <li>২৪/৭ প্রশ্ন জমা দেওয়ার সুবিধা</li>
+                    <li>বিভিন্ন মাযহাব অনুযায়ী উত্তর</li>
+                    <li>প্রমাণসহ উত্তর প্রদান</li>
+                    <li>গোপনীয়তা রক্ষা</li>
+                  </ul>
+                </div>
+
+                <!-- Service 3 -->
+                <div class='service-card'>
+                  <div class='icon'>🔍</div>
+                  <h3>হাদিস অনুসন্ধান</h3>
+                  <p>হাদিসের বিশুদ্ধতা যাচাই সহ সহীহ, হাসান ও যয়ীফ হাদিস সম্পর্কে জানুন</p>
+                  <ul>
+                    <li>হাদিসের সনদ পরীক্ষা</li>
+                    <li>বিভিন্ন কিতাব থেকে রেফারেন্স</li>
+                    <li>হাদিসের ব্যাখ্যা ও তাৎপর্য</li>
+                    <li>প্রায়োজনীয় ফতওয়া</li>
+                  </ul>
+                </div>
+              </div>
+            </section>]]></b:widget-setting>
+        </b:widget-settings>
+        <b:includable id='main'>
+  <!-- only display title if it's non-empty -->
+  <b:if cond='data:title != &quot;&quot;'>
+    <h2 class='title'><data:title/></h2>
+  </b:if>
+  <div class='widget-content'>
+    <data:content/>
+  </div>
+
+  <b:include name='quickedit'/>
+</b:includable>
+      </b:widget>
+    </b:section>
+
+    <!-- Pricing Section Widget -->
+    <b:section class='pricing-section-widget' id='pricing-section-widget' showaddelement='yes'>
+      <b:widget id='HTML6' locked='false' title='' type='HTML'>
+        <b:widget-settings>
+          <b:widget-setting name='content'><![CDATA[<section class='pricing-section' id='pricing'>
+              <div class='section-title'>
+                <h2>মূল্য তালিকা</h2>
+                <p>আপনার প্রয়োজন অনুযায়ী সঠিক প্যাকেজ নির্বাচন করুন এবং ইসলামিক জ্ঞানের ভান্ডার সমৃদ্ধ করুন</p>
+              </div>
+              
+              <div class='pricing-cards'>
+                <!-- Basic Plan -->
+                <div class='pricing-card'>
+                  <h3>প্রাথমিক</h3>
+                  <p>যারা ইসলামিক জ্ঞানের প্রাথমিক স্তরে আছেন তাদের জন্য উপযুক্ত</p>
+                  <div class='price'>৳৫০০ <span>/মাস</span></div>
+                  <ul>
+                    <li>প্রতিদিন ১০টি প্রশ্ন</li>
+                    <li>কুরআন তাফসীর সীমিত</li>
+                    <li>সাধারণ হাদিস অনুসন্ধান</li>
+                    <li>ইমেইল সাপোর্ট</li>
+                  </ul>
+                  <a class='btn' href='#contact'>নিবন্ধন করুন</a>
+                </div>
+
+                <!-- Standard Plan -->
+                <div class='pricing-card popular'>
+                  <h3>মানক</h3>
+                  <p>ধর্মীয় জ্ঞান বাড়াতে আগ্রহী ব্যক্তিদের জন্য আদর্শ প্যাকেজ</p>
+                  <div class='price'>৳১৫০০ <span>/মাস</span></div>
+                  <ul>
+                    <li>প্রতিদিন ৩০টি প্রশ্ন</li>
+                    <li>বিস্তৃত তাফসীর সুবিধা</li>
+                    <li>হাদিস বিশুদ্ধতা যাচাই</li>
+                    <li>ফিকহ বিষয়ক প্রশ্নোত্তর</li>
+                    <li>প্রাথমিক ভিডিও সাপোর্ট</li>
+                  </ul>
+                  <a class='btn' href='#contact'>নিবন্ধন করুন</a>
+                </div>
+
+                <!-- Premium Plan -->
+                <div class='pricing-card'>
+                  <h3>প্রিমিয়াম</h3>
+                  <p>গবেষক ও বিশেষজ্ঞদের জন্য সম্পূর্ণ সুবিধা</p>
+                  <div class='price'>৳৩০০০ <span>/মাস</span></div>
+                  <ul>
+                    <li>অসীম প্রশ্নের সুবিধা</li>
+                    <li>বিশেষজ্ঞ পর্যালোচিত তাফসীর</li>
+                    <li>গবেষণামূলক প্রশ্নোত্তর</li>
+                    <li>বিভিন্ন মাযহাবের তুলনা</li>
+                    <li>ডেডিকেটেড সাপোর্ট</li>
+                  </ul>
+                  <a class='btn' href='#contact'>নিবন্ধন করুন</a>
+                </div>
+              </div>
+            </section>]]></b:widget-setting>
+        </b:widget-settings>
+        <b:includable id='main'>
+  <!-- only display title if it's non-empty -->
+  <b:if cond='data:title != &quot;&quot;'>
+    <h2 class='title'><data:title/></h2>
+  </b:if>
+  <div class='widget-content'>
+    <data:content/>
+  </div>
+
+  <b:include name='quickedit'/>
+</b:includable>
+      </b:widget>
+    </b:section>
+
+    <!-- Resources Section Widget -->
+    <b:section class='resources-section-widget' id='resources-section-widget' showaddelement='yes'>
+      <b:widget id='HTML7' locked='false' title='' type='HTML'>
+        <b:widget-settings>
+          <b:widget-setting name='content'><![CDATA[<section class='resources-section' id='resources'>
+              <div class='section-title'>
+                <h2>ইসলামিক রিসোর্স</h2>
+                <p>ইসলামিক জ্ঞান বৃদ্ধির জন্য আমাদের নির্বাচিত রিসোর্স সংগ্রহ</p>
+              </div>
+              
+              <div class='side-by-side-container'>
+                <div class='side-by-side-section'>
+                  <h3>কুরআন শিক্ষা</h3>
+                  <p>কুরআন পাঠ, তাজবীদ ও হিফজ সম্পর্কিত সম্পদ</p>
+                  <ul>
+                    <li>কুরআন অনুবাদ ও তাফসীর</li>
+                    <li>তাজবীদ শিক্ষার ভিডিও টিউটোরিয়াল</li>
+                    <li>হিফজ প্রোগ্রাম ও গাইডলাইন</li>
+                    <li>কুরআনিক আরবি শিক্ষা</li>
+                  </ul>
+                  <a class='btn' href='#' style='margin-top: 20px;'>রিসোর্স এক্সপ্লোর করুন</a>
+                </div>
+                
+                <div class='side-by-side-section'>
+                  <h3>হাদিস গ্রন্থ</h3>
+                  <p>বিভিন্ন হাদিস গ্রন্থ ও বিশুদ্ধতা যাচাই</p>
+                  <ul>
+                    <li>সহীহ বুখারী ও মুসলিম</li>
+                    <li>সুনান গ্রন্থসমূহ</li>
+                    <li>হাদিসের গাইডলাইন সিস্টেম</li>
+                    <li>হাদিস অ্যাপ্লিকেশন</li>
+                  </ul>
+                  <a class='btn' href='#' style='margin-top: 20px;'>রিসোর্স এক্সপ্লোর করুন</a>
+                </div>
+              </div>
+            </section>]]></b:widget-setting>
+        </b:widget-settings>
+        <b:includable id='main'>
+  <!-- only display title if it's non-empty -->
+  <b:if cond='data:title != &quot;&quot;'>
+    <h2 class='title'><data:title/></h2>
+  </b:if>
+  <div class='widget-content'>
+    <data:content/>
+  </div>
+
+  <b:include name='quickedit'/>
+</b:includable>
+      </b:widget>
+    </b:section>
+
+    <!-- Chatbot Widget -->
+    <b:section class='chatbot-widget' id='chatbot-widget' showaddelement='yes'>
+      <b:widget id='HTML11' locked='false' title='' type='HTML'>
+        <b:widget-settings>
+          <b:widget-setting name='content'><![CDATA[<section class='chatbot-section' id='chatbot'>
+              <div class='section-title'>
+                <h2>ইসলামিক চ্যাটবট</h2>
+                <p>আমাদের AI চ্যাটবটের সাথে কথা বলে ইসলামিক প্রশ্নের উত্তর পান</p>
+              </div>
+              
+              <div class='chat-container'>
+                <div class='chat-header'>
+                    <h3>ইসলামিক সহায়ক</h3>
+                    <div class='chat-controls'>
+                        <button class='btn btn-sm btn-icon' id='settings-toggle'>
+                            <i class='fas fa-cog'/>
+                        </i></button>
+                        <button class='btn btn-sm btn-icon' id='fullscreen-toggle'>
+                            <i class='fas fa-expand'/>
+                        </i></button>
+                    </div>
+                </div>
+                
+                <div id='chatbot-interface'>
+                  <div class='message bot'>
+                    <div class='message-header'>
+                      <div class='avatar'>আল কুরআন বট:</div>
+                      <div>
+                        <strong>আসসালামু আলাইকুম</strong>
+                      </div>
+                    </div>
+                    <div class='message-content'>
+                        কুরআনের আয়াত বা তাফসীরের খোঁজে প্রশ্ন লিখুন। উদাহরণ: "সূরা বাকারা আয়াত 255" এবং "রাজীয়ুন ফজলত সম্পর্কে হাদিস"
+                    </div>
+                    <div class='timestamp' id='current-date'/>
+                  </div>
+                </div>
+                
+                <div class='chat-input-container'>
+                  <input id='chatbot-input' placeholder='আপনার প্রশ্ন লিখুন...' type='text'/>
+                  <button class='btn' onclick='sendChatMessage()'>
+                    <i class='fas fa-paper-plane'/> পাঠান
+                  </i></button>
+                </div>
+                
+                <div class='chat-footer'>
+                  <p>চ্যাটবটটি কুরআন, হাদিস ও বিশেষজ্ঞ আলেমদের তাফসীর থেকে তথ্য প্রদান করে</p>
+                </div>
+                
+                <!-- Settings Panel -->
+                <div class='settings-panel' id='settings-panel'>
+                    <div class='settings-header'>
+                        <h3>সেটিংস</h3>
+                        <button class='btn btn-sm btn-icon' id='close-settings'>
+                            <i class='fas fa-times'/>
+                        </i></button>
+                    </div>
+                    
+                    <div class='settings-group'>
+                        <h3>আরবি ফন্ট</h3>
+                        <div class='font-option'>
+                            <span>ফন্ট স্টাইল</span>
+                            <select class='font-select' id='arabic-font-family'>
+                                <option value="&#39;Scheherazade New&#39;, serif" />Scheherazade
+                                <option value="&#39;Traditional Arabic&#39;, serif" />Traditional Arabic
+                                <option value="&#39;Amiri&#39;, serif" />Amiri
+                            </select>
+                        </div>
+                        <div class='font-option'>
+                            <span>ফন্ট সাইজ</span>
+                            <div class='size-controls'>
+                                <button class='size-btn' onclick='changeArabicFontSize("decrease")'>-</button>
+                                <span class='size-value' id='arabic-font-size-value'>1.5rem</span>
+                                <button class='size-btn' onclick='changeArabicFontSize("increase")'>+</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class='settings-group'>
+                        <h3>বাংলা ফন্ট</h3>
+                        <div class='font-option'>
+                            <span>ফন্ট স্টাইল</span>
+                            <select class='font-select' id='bengali-font-family'>
+                                <option value="&#39;Hind Siliguri&#39;, sans-serif" />Hind Siliguri
+                                <option value="&#39;Kalpurush&#39;, sans-serif" />Kalpurush
+                                <option value="&#39;SolaimanLipi&#39;, sans-serif" />SolaimanLipi
+                            </select>
+                        </div>
+                        <div class='font-option'>
+                            <span>ফন্ট সাইজ</span>
+                            <div class='size-controls'>
+                                <button class='size-btn' onclick='changeBengaliFontSize("decrease")'>-</button>
+                                <span class='size-value' id='bengali-font-size-value'>1rem</span>
+                                <button class='size-btn' onclick='changeBengaliFontSize("increase")'>+</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class='settings-group'>
+                        <h3>থিম</h3>
+                        <div class='font-option'>
+                            <span>ডার্ক মোড</span>
+                            <label class='switch'>
+                                <input id='dark-mode-toggle' type='checkbox'/>
+                                <span class='slider round'/>
+                            </span></label>
+                        </div>
+                    </div>
+                </div>
+              </div>
+            </div></section>]]></b:widget-setting>
+        </b:widget-settings>
+        <b:includable id='main'>
+  <!-- only display title if it's non-empty -->
+  <b:if cond='data:title != &quot;&quot;'>
+    <h2 class='title'><data:title/></h2>
+  </b:if>
+  <div class='widget-content'>
+    <data:content/>
+  </div>
+
+  <b:include name='quickedit'/>
+</b:includable>
+      </b:widget>
+    </b:section>
+
+    <!-- Contact Section Widget -->
+    <b:section class='contact-section-widget' id='contact-section-widget' showaddelement='yes'>
+      <b:widget id='HTML9' locked='false' title='' type='HTML'>
+        <b:widget-settings>
+          <b:widget-setting name='content'><![CDATA[<section class='contact-section' id='contact'>
+              <div class='section-title'>
+                <h2>যোগাযোগ করুন</h2>
+                <p>আমাদের সাথে যোগাযোগ করে আপনার যেকোন প্রশ্ন, মতামত জানুন</p>
+              </div>
+              
+              <div class='contact-container'>
+                <div class='contact-info'>
+                  <h3>আমাদের সাথে যোগাযোগ</h3>
+                  <p>আপনার যেকোন প্রশ্ন, মতামত বা পরামর্শ আমাদের সাথে শেয়ার করতে নিচের তথ্য ব্যবহার করে যোগাযোগ করুন।</p>
+                  
+                  <div class='contact-details'>
+                    <div class='contact-item'>
+                      <div class='contact-icon'>📧</div>
+                      <div class='contact-text'>
+                        <h4>ইমেইল</h4>
+                        <p>info@islamicchatbot.com</p>
+                      </div>
+                    </div>
+                    
+                    <div class='contact-item'>
+                      <div class='contact-icon'>📱</div>
+                      <div class='contact-text'>
+                        <h4>ফোন</h4>
+                        <p>+880 1234 567890</p>
+                      </div>
+                    </div>
+                    
+                    <div class='contact-item'>
+                      <div class='contact-icon'>🏢</div>
+                      <div class='contact-text'>
+                        <h4>ঠিকানা</h4>
+                        <p>১২৩ ইসলামিক সেন্টার, ঢাকা-১০০০, বাংলাদেশ</p>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <div class='social-links'>
+                    <a class='social-link' href='#'>📱</a>
+                    <a class='social-link' href='#'>💻</a>
+                    <a class='social-link' href='#'>📘</a>
+                    <a class='social-link' href='#'>📸</a>
+                    <a class='social-link' href='#'>▶️</a>
+                  </div>
+                </div>
+                
+                <form class='contact-form'>
+                  <div class='form-group'>
+                    <label for='name'>আপনার নাম</label>
+                    <input id='name' placeholder='আপনার পূর্ণ নাম লিখুন' required='required' type='text'/>
+                  </div>
+                  
+                  <div class='form-group'>
+                    <label for='email'>ইমেইল ঠিকানা</label>
+                    <input id='email' placeholder='আপনার ইমেইল ঠিকানা লিখুন' required='required' type='email'/>
+                  </div>
+                  
+                  <div class='form-group'>
+                    <label for='subject'>বিষয়</label>
+                    <select id='subject' required='required'>
+                      <option value="" />একটি বিষয় নির্বাচন করুন
+                      <option value="quran" />কুরআন সম্পর্কিত
+                      <option value="hadith" />হাদিস সম্পর্কিত
+                      <option value="fiqh" />ফিকহ সম্পর্কিত
+                      <option value="technical" />টেকনিক্যাল ইস্যু
+                      <option value="other" />অন্যান্য
+                    </select>
+                  </div>
+                  
+                  <div class='form-group'>
+                    <label for='message'>আপনার বার্তা</label>
+                    <textarea id='message' placeholder='আপনার প্রশ্ন বা মন্তব্য লিখুন' required='required'/></textarea></div></form></div></section>]]></b:widget-setting>
+        </b:widget-settings>
+        <b:includable id='main'>
+  <!-- only display title if it's non-empty -->
+  <b:if cond='data:title != &quot;&quot;'>
+    <h2 class='title'><data:title/></h2>
+  </b:if>
+  <div class='widget-content'>
+    <data:content/>
+  </div>
+
+  <b:include name='quickedit'/>
+</b:includable>
+      </b:widget>
+    </b:section>
+  </div>
+
+  <!-- Footer Widget -->
+  <b:section class='footer-section' id='footer-section' showaddelement='yes'>
+    <b:widget id='HTML10' locked='true' title='' type='HTML'>
+      <b:widget-settings>
+        <b:widget-setting name='content'><![CDATA[<footer>
+            <div class='footer-content'>
+              <div class='footer-column'>
+                <h3>ইসলামিক চ্যাটবট</h3>
+                <p>কুরআন, হাদিস ও ইসলামিক জ্ঞানের নির্ভরযোগ্য উৎস। আমাদের AI চ্যাটবটের মাধ্যমে আপনার প্রশ্নের উত্তর পান।</p>
+              </div>
+              
+              <div class='footer-column'>
+                <h3>দ্রুত লিংক</h3>
+                <ul class='footer-links'>
+                  <li><a href='#intro'>হোম</a></li>
+                  <li><a href='#services'>সেবাসমূহ</a></li>
+                  <li><a href='#pricing'>মূল্য তালিকা</a></li>
+                  <li><a href='#resources'>রিসোর্স</a></li>
+                  <li><a href='#contact'>যোগাযোগ</a></li>
+                </ul>
+              </div>
+              
+              <div class='footer-column'>
+                <h3>ইসলামিক রিসোর্স</h3>
+                <ul class='footer-links'>
+                  <li><a href='#'>কুরআন তাফসীর</a></li>
+                  <li><a href='#'>হাদিস ডাটাবেস</a></li>
+                  <li><a href='#'>ফিকহ গবেষণা</a></li>
+                  <li><a href='#'>ইসলামিক বই</a></li>
+                  <li><a href='#'>শায়খদের বক্তব্য</a></li>
+                </ul>
+              </div>
+              
+              <div class='footer-column'>
+                <h3>যোগাযোগ তথ্য</h3>
+                <ul class='footer-links'>
+                  <li><a href='mailto:info@islamicchatbot.com'>📧 info@islamicchatbot.com</a></li>
+                  <li><a href='tel:+8801234567890'>📱 +880 1234 567890</a></li>
+                  <li>🏢 ১২৩ ইসলামিক সেন্টার, ঢাকা</li>
+                </ul>
+              </div>
+            </div>
+            
+            <div class='footer-bottom'>
+              <div class='copyright'>
+                ২০২৫ ইসলামিক চ্যাটবট প্ল্যাটফর্ম | ডিজাইন: আকতারুজ্জামান মোল্লা
+              </div>
+            </div>
+          </footer>]]></b:widget-setting>
+      </b:widget-settings>
+      <b:includable id='main'>
+  <!-- only display title if it's non-empty -->
+  <b:if cond='data:title != &quot;&quot;'>
+    <h2 class='title'><data:title/></h2>
+  </b:if>
+  <div class='widget-content'>
+    <data:content/>
+  </div>
+
+  <b:include name='quickedit'/>
+</b:includable>
+    </b:widget>
+  </b:section>
+
+  <!-- Back to Top Button -->
+  <a class='back-to-top' href='#' id='back-to-top'>&#8593;</a>
+
+  <!-- Fullscreen Chat Modal -->
+  <div class='fullscreen-mode' id='fullscreen-chat'>
+      <div class='fullscreen-header'>
+          <h3>ইসল&#2494;ম&#2495;ক চ&#2509;য&#2494;টবট</h3>
+          <button class='btn' onclick='closeFullscreen()'>
+              <i class='fas fa-compress'/> ছ&#2507;ট কর&#2497;ন
+          </button>
+      </div>
+      <div class='fullscreen-chat' id='fullscreen-chat-interface'>
+          <!-- Messages will be copied here -->
+      </div>
+      <div class='fullscreen-input-container'>
+          <input id='fullscreen-chat-input' placeholder='আপনার প্রশ্ন লিখুন...' type='text'/>
+          <button class='btn' onclick='sendFullscreenChatMessage()'>
+              <i class='fas fa-paper-plane'/> প&#2494;ঠ&#2494;ন
+          </button>
+      </div>
+  </div>
+
+  <!-- Fullscreen Tafsir Modal -->
+  <div class='fullscreen' id='fullscreen-tafsir' style='display: none;'>
+      <div class='fullscreen-header'>
+          <h2 id='fullscreen-tafsir-title'/>
+          <button class='btn' onclick='closeFullscreenTafsir()'>বন&#2509;ধ কর&#2497;ন</button>
+      </div>
+      <div id='fullscreen-tafsir-text'/>
+  </div>
+
+  <!-- Scripts -->
+  <script>
+    // All your JavaScript remains unchanged
+    // Configuration variables
+    let arabicFontSize = 1.5; // in rem
+    let bengaliFontSize = 1.0; // in rem
+    let isFullscreen = false;
+    
+    // DOM Elements
+    const settingsPanel = document.getElementById(&#39;settings-panel&#39;);
+    const settingsToggle = document.getElementById(&#39;settings-toggle&#39;);
+    const closeSettings = document.getElementById(&#39;close-settings&#39;);
+    const fullscreenToggle = document.getElementById(&#39;fullscreen-toggle&#39;);
+    const fullscreenChat = document.getElementById(&#39;fullscreen-chat&#39;);
+    const arabicFontFamilySelect = document.getElementById(&#39;arabic-font-family&#39;);
+    const bengaliFontFamilySelect = document.getElementById(&#39;bengali-font-family&#39;);
+    const arabicFontSizeValue = document.getElementById(&#39;arabic-font-size-value&#39;);
+    const bengaliFontSizeValue = document.getElementById(&#39;bengali-font-size-value&#39;);
+    const darkModeToggle = document.getElementById(&#39;dark-mode-toggle&#39;);
+    
+    // Your existing variables
+    let quranData = [];
+    let arabicData = [];
+    let tafsirData = {};
+    let currentAya = null;
+    let isTyping = false;
+    let currentSurahPage = 1;
+    const surahsPerPage = 10;
+    let selectedRating = 0;
+    let bookmarks = JSON.parse(localStorage.getItem(&#39;quranBotBookmarks&#39;)) || [];
+    let voiceConfidence = parseFloat(localStorage.getItem(&#39;voiceConfidence&#39;)) || 0.7;
+    let autoSubmitVoice = localStorage.getItem(&#39;autoSubmitVoice&#39;) === &#39;true&#39;;
+    let voiceFeedback = localStorage.getItem(&#39;voiceFeedback&#39;) !== &#39;false&#39;;
+    let darkMode = localStorage.getItem(&#39;darkMode&#39;) === &#39;true&#39;;
+
+    // Initialize
+    document.addEventListener(&#39;DOMContentLoaded&#39;, function() {
+        // Load saved settings
+        loadSettings();
+        
+        // Show current date
+        showCurrentDate();
+        
+        // Load daily ayat
+        loadDailyAyat();
+        
+        // Event listeners
+        settingsToggle.addEventListener(&#39;click&#39;, toggleSettings);
+        closeSettings.addEventListener(&#39;click&#39;, toggleSettings);
+        fullscreenToggle.addEventListener(&#39;click&#39;, openFullscreen);
+        
+        arabicFontFamilySelect.addEventListener(&#39;change&#39;, updateArabicFont);
+        bengaliFontFamilySelect.addEventListener(&#39;change&#39;, updateBengaliFont);
+        
+        darkModeToggle.addEventListener(&#39;change&#39;, toggleDarkMode);
+        
+        // Enter key to send message
+        document.getElementById(&#39;chatbot-input&#39;).addEventListener(&#39;keypress&#39;, function(e) {
+            if (e.key === &#39;Enter&#39;) {
+                sendChatMessage();
+            }
+        });
+        
+        document.getElementById(&#39;fullscreen-chat-input&#39;).addEventListener(&#39;keypress&#39;, function(e) {
+            if (e.key === &#39;Enter&#39;) {
+                sendFullscreenChatMessage();
+            }
+        });
+        
+        // Back to top button
+        window.addEventListener(&#39;scroll&#39;, toggleBackToTop);
+        document.getElementById(&#39;back-to-top&#39;).addEventListener(&#39;click&#39;, function(e) {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: &#39;smooth&#39; });
+        });
+        
+        // Load your data
+        fetchData();
+    });
+    
+    // Toggle settings panel
+    function toggleSettings() {
+        settingsPanel.classList.toggle(&#39;open&#39;);
+    }
+    
+    // Open fullscreen mode
+    function openFullscreen() {
+        isFullscreen = true;
+        
+        // Copy messages to fullscreen view
+        const chatInterface = document.getElementById(&#39;chatbot-interface&#39;);
+        const fullscreenInterface = document.getElementById(&#39;fullscreen-chat-interface&#39;);
+        fullscreenInterface.innerHTML = chatInterface.innerHTML;
+        
+        // Show fullscreen
+        fullscreenChat.style.display = &#39;flex&#39;;
+        document.body.style.overflow = &#39;hidden&#39;;
+    }
+    
+    // Close fullscreen mode
+    function closeFullscreen() {
+        isFullscreen = false;
+        fullscreenChat.style.display = &#39;none&#39;;
+        document.body.style.overflow = &#39;auto&#39;;
+    }
+    
+    // Change Arabic font size
+    function changeArabicFontSize(action) {
+        if (action === &#39;increase&#39;) {
+            arabicFontSize += 0.1;
+        } else if (action === &#39;decrease&#39; &amp;&amp; arabicFontSize &gt; 0.8) {
+            arabicFontSize -= 0.1;
+        }
+        
+        arabicFontSizeValue.textContent = arabicFontSize.toFixed(1) + &#39;rem&#39;;
+        document.documentElement.style.setProperty(&#39;--arabic-font-size&#39;, arabicFontSize + &#39;rem&#39;);
+        
+        // Save settings
+        saveSettings();
+    }
+    
+    // Change Bengali font size
+    function changeBengaliFontSize(action) {
+        if (action === &#39;increase&#39;) {
+            bengaliFontSize += 0.1;
+        } else if (action === &#39;decrease&#39; &amp;&amp; bengaliFontSize &gt; 0.8) {
+            bengaliFontSize -= 0.1;
+        }
+        
+        bengaliFontSizeValue.textContent = bengaliFontSize.toFixed(1) + &#39;rem&#39;;
+        document.documentElement.style.setProperty(&#39;--bengali-font-size&#39;, bengaliFontSize + &#39;rem&#39;);
+        
+        // Save settings
+        saveSettings();
+    }
+    
+    // Update Arabic font family
+    function updateArabicFont() {
+        const selectedFont = arabicFontFamilySelect.value;
+        document.documentElement.style.setProperty(&#39;--arabic-font-family&#39;, selectedFont);
+        
+        // Save settings
+        saveSettings();
+    }
+    
+    // Update Bengali font family
+    function updateBengaliFont() {
+        const selectedFont = bengaliFontFamilySelect.value;
+        document.documentElement.style.setProperty(&#39;--bengali-font-family&#39;, selectedFont);
+        
+        // Save settings
+        saveSettings();
+    }
+    
+    // Toggle dark mode
+    function toggleDarkMode() {
+        const isDarkMode = darkModeToggle.checked;
+        if (isDarkMode) {
+            document.documentElement.setAttribute(&#39;data-theme&#39;, &#39;dark&#39;);
+        } else {
+            document.documentElement.removeAttribute(&#39;data-theme&#39;);
+        }
+        
+        // Save settings
+        localStorage.setItem(&#39;darkMode&#39;, isDarkMode);
+    }
+    
+    // Save settings to localStorage
+    function saveSettings() {
+        const settings = {
+            arabicFontSize: arabicFontSize,
+            bengaliFontSize: bengaliFontSize,
+            arabicFontFamily: arabicFontFamilySelect.value,
+            bengaliFontFamily: bengaliFontFamilySelect.value,
+            darkMode: darkModeToggle.checked
+        };
+        
+        localStorage.setItem(&#39;chatbotSettings&#39;, JSON.stringify(settings));
+    }
+    
+    // Load settings from localStorage
+    function loadSettings() {
+        const savedSettings = localStorage.getItem(&#39;chatbotSettings&#39;);
+        
+        if (savedSettings) {
+            const settings = JSON.parse(savedSettings);
+            
+            // Apply settings
+            arabicFontSize = settings.arabicFontSize || 1.5;
+            bengaliFontSize = settings.bengaliFontSize || 1.0;
+            
+            arabicFontSizeValue.textContent = arabicFontSize.toFixed(1) + &#39;rem&#39;;
+            bengaliFontSizeValue.textContent = bengaliFontSize.toFixed(1) + &#39;rem&#39;;
+            
+            document.documentElement.style.setProperty(&#39;--arabic-font-size&#39;, arabicFontSize + &#39;rem&#39;);
+            document.documentElement.style.setProperty(&#39;--bengali-font-size&#39;, bengaliFontSize + &#39;rem&#39;);
+            
+            if (settings.arabicFontFamily) {
+                arabicFontFamilySelect.value = settings.arabicFontFamily;
+                document.documentElement.style.setProperty(&#39;--arabic-font-family&#39;, settings.arabicFontFamily);
+            }
+            
+            if (settings.bengaliFontFamily) {
+                bengaliFontFamilySelect.value = settings.bengaliFontFamily;
+                document.documentElement.style.setProperty(&#39;--bengali-font-family&#39;, settings.bengaliFontFamily);
+            }
+            
+            // Dark mode
+            const darkMode = localStorage.getItem(&#39;darkMode&#39;) === &#39;true&#39;;
+            darkModeToggle.checked = darkMode;
+            if (darkMode) {
+                document.documentElement.setAttribute(&#39;data-theme&#39;, &#39;dark&#39;);
+            }
+        }
+    }
+    
+    // Show current date
+    function showCurrentDate() {
+        const now = new Date();
+        const options = { weekday: &#39;long&#39;, year: &#39;numeric&#39;, month: &#39;long&#39;, day: &#39;numeric&#39; };
+        const dateStr = now.toLocaleDateString(&#39;bn-BD&#39;, options);
+        document.getElementById(&#39;current-date&#39;).textContent = dateStr;
+    }
+    
+    // Load daily ayat
+    function loadDailyAyat() {
+        // This function will be updated when Quran data is loaded
+        // For now, set a default ayat
+        document.getElementById(&#39;daily-ayat-arabic&#39;).textContent = &#39;الل&#1617;&#1614;ه&#1615; ل&#1614;ا إ&#1616;ل&#1614;&#1648;ه&#1614; إ&#1616;ل&#1617;&#1614;ا ه&#1615;و&#1614; ال&#1618;ح&#1614;ي&#1617;&#1615; ال&#1618;ق&#1614;ي&#1617;&#1615;وم&#1615;&#39;;
+        document.getElementById(&#39;daily-ayat-translation&#39;).textContent = &#39;আল&#2509;ল&#2494;হ, ত&#2495;ন&#2495; ছ&#2494;ড&#2492;&#2494; ক&#2507;ন ইল&#2494;হ ন&#2503;ই, ত&#2495;ন&#2495; চ&#2495;রঞ&#2509;জ&#2496;ব, সবক&#2495;ছ&#2497;র ধ&#2494;রক&#39;;
+        document.getElementById(&#39;daily-ayat-reference&#39;).textContent = &#39;স&#2498;র&#2494; আল-ব&#2494;ক&#2494;র&#2494;, আয&#2492;&#2494;ত ২৫৫ (আয&#2492;&#2494;ত&#2497;ল ক&#2497;রস&#2496;)&#39;;
+    }
+    
+    // Load random ayat
+    function loadRandomAyat() {
+        if (quranData.length &gt; 0) {
+            const randomIndex = Math.floor(Math.random() * quranData.length);
+            const randomAyat = quranData[randomIndex];
+            const arabicAyat = arabicData.find(a =&gt; a.sura === randomAyat.sura &amp;&amp; a.VerseIDAr === randomAyat.aya);
+            
+            if (arabicAyat &amp;&amp; arabicAyat.ayat) {
+                document.getElementById(&#39;daily-ayat-arabic&#39;).textContent = arabicAyat.ayat;
+            }
+            
+            document.getElementById(&#39;daily-ayat-translation&#39;).textContent = randomAyat.text;
+            document.getElementById(&#39;daily-ayat-reference&#39;).textContent = `স&#2498;র&#2494; ${convertToBengaliNumerals(randomAyat.sura)}, আয&#2492;&#2494;ত ${convertToBengaliNumerals(randomAyat.aya)}`;
+        } else {
+            // Fallback if data not loaded yet
+            loadDailyAyat();
+        }
+    }
+    
+    // Update prayer times
+    function updatePrayerTimes(location) {
+        // Remove active class from all buttons
+        document.querySelectorAll(&#39;.location-btn&#39;).forEach(btn =&gt; {
+            btn.classList.remove(&#39;active&#39;);
+        });
+        
+        // Add active class to clicked button
+        event.target.classList.add(&#39;active&#39;);
+        
+        // Update prayer times based on location
+        // This is a simplified version - in a real app, you would fetch actual prayer times
+        const prayerTimes = {
+            dhaka: {
+                fajr: &#39;৪:৩০ AM&#39;,
+                dhuhr: &#39;১২:১৫ PM&#39;,
+                asr: &#39;৪:০০ PM&#39;,
+                maghrib: &#39;৬:৩০ PM&#39;,
+                isha: &#39;৮:۰۰ PM&#39;
+            },
+            chittagong: {
+                fajr: &#39;৪:২৫ AM&#39;,
+                dhuhr: &#39;১২:১০ PM&#39;,
+                asr: &#39;৩:৫৫ PM&#39;,
+                maghrib: &#39;৬:২৫ PM&#39;,
+                isha: &#39;৭:৫৫ PM&#39;
+            },
+            khulna: {
+                fajr: &#39;৪:৩৫ AM&#39;,
+                dhuhr: &#39;১২:২০ PM&#39;,
+                asr: &#39;৪:০৫ PM&#39;,
+                maghrib: &#39;৬:৩৫ PM&#39;,
+                isha: &#39;৮:০৫ PM&#39;
+            },
+            rajshahi: {
+                fajr: &#39;৪:৪০ AM&#39;,
+                dhuhr: &#39;১২:২৫ PM&#39;,
+                asr: &#39;৪:১০ PM&#39;,
+                maghrib: &#39;৬:৪০ PM&#39;,
+                isha: &#39;৮:১০ PM&#39;
+            }
+        };
+        
+        const times = prayerTimes[location];
+        document.getElementById(&#39;fajr-time&#39;).querySelector(&#39;.prayer-time&#39;).textContent = times.fajr;
+        document.getElementById(&#39;dhuhr-time&#39;).querySelector(&#39;.prayer-time&#39;).textContent = times.dhuhr;
+        document.getElementById(&#39;asr-time&#39;).querySelector(&#39;.prayer-time&#39;).textContent = times.asr;
+        document.getElementById(&#39;maghrib-time&#39;).querySelector(&#39;.prayer-time&#39;).textContent = times.maghrib;
+        document.getElementById(&#39;isha-time&#39;).querySelector(&#39;.prayer-time&#39;).textContent = times.isha;
+    }
+    
+    // Toggle back to top button
+    function toggleBackToTop() {
+        const backToTop = document.getElementById(&#39;back-to-top&#39;);
+        if (window.scrollY &gt; 300) {
+            backToTop.classList.add(&#39;active&#39;);
+        } else {
+            backToTop.classList.remove(&#39;active&#39;);
+        }
+    }
+    
+    // Send message from regular chat
+    function sendChatMessage() {
+        const input = document.getElementById(&#39;chatbot-input&#39;);
+        const message = input.value.trim();
+        
+        if (message) {
+            addUserMessage(message);
+            input.value = &#39;&#39;;
+            
+            // Process the message with your existing functions
+            processUserMessage(message);
+        }
+    }
+    
+    // Send message from fullscreen chat
+    function sendFullscreenChatMessage() {
+        const input = document.getElementById(&#39;fullscreen-chat-input&#39;);
+        const message = input.value.trim();
+        
+        if (message) {
+            // Add to both regular and fullscreen chat
+            addUserMessage(message);
+            input.value = &#39;&#39;;
+            
+            // Process the message with your existing functions
+            processUserMessage(message);
+        }
+    }
+    
+    // Add user message to chat
+    function addUserMessage(content) {
+        const chatInterface = isFullscreen ? 
+            document.getElementById(&#39;fullscreen-chat-interface&#39;) : 
+            document.getElementById(&#39;chatbot-interface&#39;);
+            
+        const messageDiv = document.createElement(&#39;div&#39;);
+        messageDiv.className = &#39;message user&#39;;
+        
+        const now = new Date();
+        const timeStr = now.toLocaleTimeString(&#39;bn-BD&#39;, { hour: &#39;2-digit&#39;, minute: &#39;2-digit&#39; });
+        
+        messageDiv.innerHTML = `
+            <div class='message-content'>${content}</div>
+            <div class='timestamp'>${timeStr}</div>
+        `;
+        
+        chatInterface.appendChild(messageDiv);
+        scrollChatToBottom();
+        
+        // Also update the other chat view if in fullscreen
+        if (isFullscreen) {
+            const regularInterface = document.getElementById(&#39;chatbot-interface&#39;);
+            regularInterface.appendChild(messageDiv.cloneNode(true));
+        }
+    }
+    
+    // Process user message with your existing functions
+    function processUserMessage(query) {
+        showTypingIndicator();
+        
+        setTimeout(() =&gt; {
+            const results = searchQuran(query);
+            displayResults(results, query);
+        }, 500);
+    }
+    
+    // Show typing indicator
+    function showTypingIndicator() {
+        const chatInterface = isFullscreen ? 
+            document.getElementById(&#39;fullscreen-chat-interface&#39;) : 
+            document.getElementById(&#39;chatbot-interface&#39;);
+            
+        const typingDiv = document.createElement(&#39;div&#39;);
+        typingDiv.className = &#39;message bot&#39;;
+        typingDiv.id = &#39;typing-indicator&#39;;
+        
+        typingDiv.innerHTML = `
+            <div class='message-header'>
+                <div class='avatar'>আল ক&#2497;রআন বট:</div>
+                <strong>ইসল&#2494;ম&#2495;ক সহ&#2494;য&#2492;ক</strong>
+            </div>
+            <div class='typing-indicator'>
+                <span/>
+                <span/>
+                <span/>
+            </div>
+        `;
+        
+        chatInterface.appendChild(typingDiv);
+        scrollChatToBottom();
+    }
+    
+    // Hide typing indicator
+    function hideTypingIndicator() {
+        const typingIndicator = document.getElementById(&#39;typing-indicator&#39;);
+        if (typingIndicator) {
+            typingIndicator.remove();
+        }
+    }
+    
+    // Add bot message to chat
+    function addBotMessage(content, type = &#39;normal&#39;) {
+        const chatInterface = isFullscreen ? 
+            document.getElementById(&#39;fullscreen-chat-interface&#39;) : 
+            document.getElementById(&#39;chatbot-interface&#39;);
+            
+        if (isTyping) {
+            hideTypingIndicator();
+        }
+        
+        const messageId = Date.now();
+        const messageDiv = document.createElement(&#39;div&#39;);
+        messageDiv.className = `message bot ${type}`;
+        messageDiv.innerHTML = content;
+        messageDiv.id = `message-${messageId}`;
+        
+        const now = new Date();
+        const timeStr = now.toLocaleTimeString(&#39;bn-BD&#39;, { hour: &#39;2-digit&#39;, minute: &#39;2-digit&#39; });
+        
+        // Add header and timestamp
+        const messageWithHeader = `
+            <div class='message-header'>
+                <div class='avatar'>ক</div>
+                <strong>ইসল&#2494;ম&#2495;ক সহ&#2494;য&#2492;ক</strong>
+            </div>
+            <div class='message-content'>${content}</div>
+            <div class='timestamp'>${timeStr}</div>
+        `;
+        
+        messageDiv.innerHTML = messageWithHeader;
+        chatInterface.appendChild(messageDiv);
+        scrollChatToBottom();
+        
+        // Also update the other chat view if in fullscreen
+        if (isFullscreen) {
+            const regularInterface = document.getElementById(&#39;chatbot-interface&#39;);
+            regularInterface.appendChild(messageDiv.cloneNode(true));
+        }
+    }
+    
+    // Scroll chat to bottom
+    function scrollChatToBottom() {
+        setTimeout(() =&gt; {
+            const chatInterface = isFullscreen ? 
+                document.getElementById(&#39;fullscreen-chat-interface&#39;) : 
+                document.getElementById(&#39;chatbot-interface&#39;);
+                
+            chatInterface.scrollTop = chatInterface.scrollHeight;
+        }, 100);
+    }
+    
+    // Your existing functions (unchanged)
+    async function fetchData() {
+        try {
+            showTypingIndicator();
+            
+            const [quranRes, arabicRes, tafsirRes] = await Promise.all([
+                fetch(&quot;https://raw.githubusercontent.com/Akter-Molla/Quran-bot-bn/main/ayats_bn.json&quot;),
+                fetch(&quot;https://raw.githubusercontent.com/alQuranBD/Database/master/json/ayats_ar.json&quot;),
+                fetch(&quot;https://raw.githubusercontent.com/Akter-Molla/Quran-bot-bn/main/Tafseer_ibn_Kathir.json&quot;)
+            ]);
+            
+            quranData = await quranRes.json();
+            arabicData = await arabicRes.json();
+            tafsirData = await tafsirRes.json();
+            
+            hideTypingIndicator();
+            initChat();
+            showCurrentDate();
+            
+            // Update daily ayat with real data
+            loadRandomAyat();
+        } catch (error) {
+            console.error(&quot;ড&#2494;ট&#2494; ল&#2507;ড করত&#2503; ত&#2509;র&#2497;ট&#2495;:&quot;, error);
+            addBotMessage(&#39;&#10060; ড&#2494;ট&#2494; ল&#2507;ড করত&#2503; সমস&#2509;য&#2494; হয&#2492;&#2503;ছ&#2503;&#39;, &#39;error&#39;);
+        }
+    }
+
+    function convertNumbers(input) {
+        const bnToEn = {&#39;০&#39;:&#39;0&#39;,&#39;১&#39;:&#39;1&#39;,&#39;২&#39;:&#39;2&#39;,&#39;৩&#39;:&#39;3&#39;,&#39;৪&#39;:&#39;4&#39;,&#39;৫&#39;:&#39;5&#39;,&#39;৬&#39;:&#39;6&#39;,&#39;৭&#39;:&#39;7&#39;,&#39;৮&#39;:&#39;8&#39;,&#39;৯&#39;:&#39;9&#39;};
+        const enToBn = {&#39;0&#39;:&#39;০&#39;,&#39;1&#39;:&#39;১&#39;,&#39;2&#39;:&#39;২&#39;,&#39;3&#39;:&#39;৩&#39;,&#39;4&#39;:&#39;৪&#39;,&#39;5&#39;:&#39;৫&#39;,&#39;6&#39;:&#39;৬&#39;,&#39;7&#39;:&#39;৭&#39;,&#39;8&#39;:&#39;৮&#39;,&#39;9&#39;:&#39;৯&#39;};
+        
+        let output = input;
+        // ব&#2494;&#2434;ল&#2494; থ&#2503;ক&#2503; ই&#2434;র&#2503;জ&#2495;
+        for (const [bn, en] of Object.entries(bnToEn)) {
+            output = output.replace(new RegExp(bn, &#39;g&#39;), en);
+        }
+        return output;
+    }
+
+    function convertToBengaliNumerals(number) {
+        const numerals = {&#39;0&#39;:&#39;০&#39;,&#39;1&#39;:&#39;১&#39;,&#39;2&#39;:&#39;২&#39;,&#39;3&#39;:&#39;৩&#39;,&#39;4&#39;:&#39;৪&#39;,&#39;5&#39;:&#39;৫&#39;,&#39;6&#39;:&#39;৬&#39;,&#39;7&#39;:&#39;৭&#39;,&#39;8&#39;:&#39;৮&#39;,&#39;9&#39;:&#39;৯&#39;};
+        return number.toString().split(&#39;&#39;).map(digit =&gt; numerals[digit] || digit).join(&#39;&#39;);
+    }
+
+    function searchQuran(query) {
+        const normalizedQuery = convertNumbers(query);
+        const suraAyaMatch = normalizedQuery.match(/^(\d+)[:\.\/,](\d+)$/);
+        
+        if (suraAyaMatch) {
+            const [, sura, aya] = suraAyaMatch;
+            const exactMatch = quranData.find(a =&gt; a.sura === sura &amp;&amp; a.aya === aya);
+            return exactMatch ? [exactMatch] : [];
+        }
+        
+        const words = normalizedQuery.toLowerCase().split(/\s+/);
+        return quranData.filter(aya =&gt; {
+            const text = aya.text.toLowerCase();
+            return words.some(word =&gt; text.includes(word));
+        });
+    }
+
+    function displayResults(results, query) {
+        if (results.length === 0) {
+            addBotMessage(&#39;ক&#2507;ন ফল&#2494;ফল প&#2494;ওয&#2492;&#2494; য&#2494;য&#2492;ন&#2495;&#39;, &#39;error&#39;);
+            return;
+        }
+        
+        let resultHTML = `<strong>&quot;${query}&quot; এর জন&#2509;য ${results.length}ট&#2495; ফল&#2494;ফল:</strong>`;
+        addBotMessage(resultHTML);
+        
+        results.forEach(aya =&gt; {
+            const arabic = arabicData.find(a =&gt; a.sura === aya.sura &amp;&amp; a.VerseIDAr === aya.aya);
+            
+            resultHTML = `
+                <div style='margin-bottom:8px;'>
+                    <strong>স&#2498;র&#2494; ${convertToBengaliNumerals(aya.sura)}, আয&#2492;&#2494;ত ${convertToBengaliNumerals(aya.aya)}:</strong>
+                </div>`;
+            
+            if (arabic?.ayat) {
+                resultHTML += `<div class='arabic-ayat'>${arabic.ayat}</div>`;
+            }
+            
+            resultHTML += `
+                <div class='bengali-text' style='margin-bottom:8px;'>${aya.text}</div>
+                <div style='display:flex; gap:8px; flex-wrap: wrap;'>
+                    <button onclick='showFullTafsir(&quot;${aya.sura}&quot;, &quot;${aya.aya}&quot;)' style='flex:1; min-width: 120px; background:var(--accent-color); color:white; border:none; padding:8px; border-radius:6px; cursor:pointer;'>
+                        ত&#2494;ফস&#2496;র দ&#2503;খ&#2497;ন
+                    </button>
+                    <button onclick='showNextAya(&quot;${aya.sura}&quot;, &quot;${aya.aya}&quot;)' style='flex:1; min-width: 120px; background:var(--secondary-color); color:white; border:none; padding:8px; border-radius:6px; cursor:pointer;'>
+                        পরবর&#2509;ত&#2496; আয&#2492;&#2494;ত
+                    </button>
+                </div>
+                <div class='timestamp'>স&#2498;র&#2494; ${convertToBengaliNumerals(aya.sura)}, আয&#2492;&#2494;ত ${convertToBengaliNumerals(aya.aya)}</div>
+            `;
+            
+            addBotMessage(resultHTML);
+            currentAya = aya;
+        });
+    }
+
+    function showNextAya(sura, aya) {
+        const nextAyaNum = parseInt(aya) + 1;
+        const nextAya = quranData.find(a =&gt; a.sura === sura &amp;&amp; a.aya === nextAyaNum.toString());
+        
+        if (nextAya) {
+            document.getElementById(&#39;chatbot-input&#39;).value = `${sura}:${nextAyaNum}`;
+            sendChatMessage();
+        } else {
+            addBotMessage(&#39;এট&#2495; এই স&#2498;র&#2494;র শ&#2503;ষ আয&#2492;&#2494;ত&#39;, &#39;info&#39;);
+        }
+    }
+
+    function showFullTafsir(sura, aya) {
+        const tafsirKey = `${sura}:${aya}`;
+        const tafsir = tafsirData[tafsirKey];
+        const arabic = arabicData.find(a =&gt; a.sura === sura &amp;&amp; a.VerseIDAr === aya);
+        const bengali = quranData.find(a =&gt; a.sura === sura &amp;&amp; a.aya === aya);
+
+        if (!tafsir?.text) {
+            addBotMessage(&#39;&#10060; এই আয&#2492;&#2494;ত&#2503;র ত&#2494;ফস&#2496;র প&#2494;ওয&#2492;&#2494; য&#2494;য&#2492;ন&#2495;&#39;, &#39;error&#39;);
+            return;
+        }
+
+        document.getElementById(&#39;fullscreen-tafsir-title&#39;).innerHTML = 
+            `ইবন&#2503; ক&#2494;স&#2496;র&#2503;র ত&#2494;ফস&#2496;র - স&#2498;র&#2494; ${convertToBengaliNumerals(sura)}, আয&#2492;&#2494;ত ${convertToBengaliNumerals(aya)}`;
+        
+        document.getElementById(&#39;fullscreen-tafsir-text&#39;).innerHTML = `
+            ${arabic?.ayat ? `<div class='arabic-ayat'>${arabic.ayat}</div>` : &#39;&#39;}
+            ${bengali?.text ? `<div class='bengali-text' style='padding:12px; background:#e8f5e9; border-radius:8px; margin-bottom:12px;'>${bengali.text}</div>` : &#39;&#39;}
+            <div class='tafsir-container bengali-text'>${tafsir.text}</div>
+        `;
+        
+        document.getElementById(&#39;fullscreen-tafsir&#39;).style.display = &#39;block&#39;;
+        document.body.style.overflow = &#39;hidden&#39;;
+    }
+
+    function closeFullscreenTafsir() {
+        document.getElementById(&#39;fullscreen-tafsir&#39;).style.display = &#39;none&#39;;
+        document.body.style.overflow = &#39;auto&#39;;
+    }
+
+    function initChat() {
+        // Enter key to send message
+        document.getElementById(&#39;chatbot-input&#39;).addEventListener(&#39;keypress&#39;, function(e) {
+            if (e.key === &#39;Enter&#39;) {
+                sendChatMessage();
+            }
+        });
+    }
+
+    // Global functions
+    window.showFullTafsir = showFullTafsir;
+    window.showNextAya = showNextAya;
+    window.closeFullscreenTafsir = closeFullscreenTafsir;
+    window.sendChatMessage = sendChatMessage;
+    window.loadRandomAyat = loadRandomAyat;
+    window.updatePrayerTimes = updatePrayerTimes;
+  </script>
+</body>
+</html>
